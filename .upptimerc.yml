@@ -1,31 +1,45 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+# Cronov public status page (Upptime). See https://upptime.js.org/docs/configuration
+owner: optimbiz
+repo: cronov-status
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: Website
+    url: https://www.cronov.com/
+    expectedStatusCodes:
+      - 200
+  - name: Pricing
+    url: https://www.cronov.com/pricing
+    expectedStatusCodes:
+      - 200
+  - name: Signup API
+    url: https://www.cronov.com/api/catalog
+    expectedStatusCodes:
+      - 200
+    __dangerous__body_down_if_text_missing: '"apps"'
+  - name: Customer workspaces
+    url: https://test.cronov.com/web/login
+    expectedStatusCodes:
+      - 200
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  cname: status.cronov.com
+  baseUrl: /
+  name: Cronov Status
+  logoUrl: https://www.cronov.com/brand/mark.svg
+  favicon: https://www.cronov.com/brand/mark.svg
+  introTitle: "Live status of Cronov services"
+  introMessage: "Current availability and response times for the Cronov website, signup and customer workspaces. Checked every 5 minutes."
+  theme: light
   navbar:
     - title: Status
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
-
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+    - title: Cronov
+      href: https://www.cronov.com/
+    - title: Help
+      href: https://www.cronov.com/help
+  css: >-
+    :root { --nav-background-color: #0f172a; --nav-color: #ffffff; --nav-current-border-bottom-color: #2563eb; --link-color: #2563eb; --body-color: #0f172a; }
+    nav { background-color: #0f172a !important; }
+    nav a, nav a:visited { color: #ffffff !important; }
+    a { color: #2563eb; }
+    h1, h2, h3, h4 { color: #0f172a; }
