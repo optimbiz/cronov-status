@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 2142,
     "timeDay": 1290,
-    "timeWeek": 2065,
+    "timeWeek": 2011,
     "timeMonth": 2142,
     "timeYear": 2142,
     "dailyMinutesDown": {}
@@ -30,7 +30,7 @@
     "uptimeYear": "100.00%",
     "time": 1920,
     "timeDay": 1085,
-    "timeWeek": 1090,
+    "timeWeek": 1155,
     "timeMonth": 1920,
     "timeYear": 1920,
     "dailyMinutesDown": {}
@@ -40,21 +40,22 @@
     "url": "https://www.cronov.com/api/catalog",
     "icon": "https://icons.duckduckgo.com/ip3/www.cronov.com.ico",
     "slug": "signup-api",
-    "status": "up",
-    "uptime": "88.42%",
-    "uptimeDay": "81.89%",
+    "status": "down",
+    "uptime": "89.28%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "85.61%",
-    "uptimeMonth": "88.42%",
-    "uptimeYear": "88.42%",
-    "time": 973,
-    "timeDay": 786,
-    "timeWeek": 692,
-    "timeMonth": 973,
-    "timeYear": 973,
+    "uptimeMonth": "89.28%",
+    "uptimeYear": "89.28%",
+    "time": 960,
+    "timeDay": 740,
+    "timeWeek": 680,
+    "timeMonth": 960,
+    "timeYear": 960,
     "dailyMinutesDown": {
       "2026-12-16": 177,
       "2026-12-15": 1013,
-      "2026-12-17": 261
+      "2026-12-17": 261,
+      "2026-12-18": 0
     }
   },
   {
@@ -70,7 +71,7 @@
     "uptimeYear": "100.00%",
     "time": 861,
     "timeDay": 901,
-    "timeWeek": 808,
+    "timeWeek": 828,
     "timeMonth": 861,
     "timeYear": 861,
     "dailyMinutesDown": {}
